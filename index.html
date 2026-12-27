@@ -1,0 +1,1068 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#240008">
+<title>Ashu & Sai ❤️ | Memora Moments</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#240008;
+--deep:#35000b;
+--wine:#4a0010;
+--red:#710018;
+--bright:#ff1744;
+--rose:#c9184a;
+--gold:#e8c16d;
+--cream:#fff0f2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+background:var(--bg);color:var(--cream);
+font-family:Poppins,sans-serif;overflow-x:hidden;
+}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold)}
+.page{
+display:none;position:relative;isolation:isolate;
+min-height:100svh;padding:100px 6% 125px;
+overflow:hidden;
+background:
+radial-gradient(ellipse at 10% 12%,#ff174426,transparent 40%),
+radial-gradient(ellipse at 90% 80%,#be002b33,transparent 45%),
+linear-gradient(140deg,#240008,#4a0010 55%,#1c0006);
+}
+.page.active{display:block;animation:pageEnter .8s ease both}
+@keyframes pageEnter{
+from{opacity:0;transform:translateY(20px) scale(.99);filter:blur(5px)}
+to{opacity:1;transform:none;filter:blur(0)}
+}
+.page:before{
+content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+background:linear-gradient(115deg,transparent 20%,#ffffff08 45%,transparent 70%);
+background-size:250% 100%;animation:lightSweep 9s linear infinite;
+}
+@keyframes lightSweep{to{background-position:-250% 0}}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
+.heading{
+text-align:center;font-size:clamp(2rem,6vw,4rem);
+line-height:1.25;color:#fff0f2;
+text-shadow:0 0 22px #ff174455;
+}
+.gradient{
+background:linear-gradient(90deg,#fff0c5,#e8c16d,#ff6686,#fff0c5);
+background-size:250% auto;color:transparent;
+background-clip:text;-webkit-background-clip:text;
+animation:goldFlow 4s linear infinite;
+}
+@keyframes goldFlow{to{background-position:250% center}}
+.subtitle{
+max-width:760px;margin:17px auto 36px;text-align:center;
+color:#f5bac7;font-size:clamp(.82rem,2vw,1rem);
+line-height:1.9;font-weight:300;
+}
+.script{font-family:"Dancing Script",cursive}
+.gold-line{
+width:95px;height:2px;margin:20px auto;
+background:linear-gradient(90deg,transparent,var(--gold),transparent);
+box-shadow:0 0 12px var(--gold);
+}
+.brand{
+position:absolute;top:25px;left:6%;letter-spacing:4px;
+color:#e8c16d;font-size:.7rem;font-weight:500;
+}
+.glass{
+background:#ffffff0d;border:1px solid #e8c16d55;
+border-radius:22px;backdrop-filter:blur(15px);
+box-shadow:0 15px 45px #0005;
+}
+.primary{
+background:linear-gradient(120deg,#fff0bd,#e8c16d,#bd812d);
+color:#42000d;border:0;border-radius:40px;
+padding:14px 27px;font-weight:600;transition:.35s;
+}
+.primary:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 0 35px #e8c16d88}
+.secondary{
+background:#ffffff10;border:1px solid var(--gold);
+border-radius:30px;color:white;padding:11px 20px;
+}
+
+/* ANIMATED BACKGROUND */
+#ambient{
+position:fixed;inset:0;z-index:30;
+pointer-events:none;overflow:hidden;
+}
+.float-heart,.rose-petal,.gold-dust{
+position:absolute;will-change:transform,opacity;
+}
+.float-heart{
+bottom:-50px;color:#ff1744;
+text-shadow:0 0 8px #ff1744,0 0 22px #ff1744;
+animation:heartRise linear forwards;
+}
+@keyframes heartRise{
+0%{transform:translate(0,0) rotate(0) scale(.5);opacity:0}
+12%{opacity:.9}
+50%{transform:translate(35px,-55vh) rotate(25deg) scale(1)}
+100%{transform:translate(-35px,-115vh) rotate(90deg) scale(.6);opacity:0}
+}
+.rose-petal{
+top:-35px;animation:petalDrop linear forwards;
+filter:drop-shadow(0 0 8px #ff174466);
+}
+@keyframes petalDrop{
+0%{transform:translate(0,-30px) rotate(0);opacity:0}
+10%{opacity:.9}
+50%{transform:translate(70px,50vh) rotate(400deg)}
+100%{transform:translate(-60px,110vh) rotate(850deg);opacity:0}
+}
+.gold-dust{
+bottom:-10px;border-radius:50%;background:#ffe6a3;
+box-shadow:0 0 8px 3px #e8c16d77;
+animation:dustRise linear forwards;
+}
+@keyframes dustRise{
+from{transform:translateY(0) scale(.5);opacity:0}
+15%{opacity:1}
+to{transform:translateY(-110vh) scale(1.5);opacity:0}
+}
+@keyframes heartbeat{
+0%,100%{transform:scale(1)}
+14%{transform:scale(1.16)}
+28%{transform:scale(1)}
+42%{transform:scale(1.1)}
+60%{transform:scale(1)}
+}
+@keyframes glowPulse{
+0%,100%{box-shadow:0 0 12px #ff174422}
+50%{box-shadow:0 0 38px #ff174466,0 0 70px #c9184a22}
+}
+@keyframes shimmer{
+0%{background-position:-200% 0}
+100%{background-position:200% 0}
+}
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(35px)}
+to{opacity:1;transform:none}
+}
+
+/* NAVIGATION */
+.navigation{
+position:fixed;z-index:100;bottom:12px;left:50%;
+transform:translateX(-50%);width:min(95%,640px);
+display:flex;align-items:center;justify-content:space-between;
+gap:7px;padding:10px;background:#1f0008ed;
+border:1px solid #a82b49;border-radius:50px;
+backdrop-filter:blur(18px);box-shadow:0 8px 35px #0008;
+}
+.nav-btn{background:transparent;color:white;border:0;padding:10px 12px;border-radius:30px;font-size:.78rem}
+.nav-btn:hover{background:#710018}
+.nav-btn:disabled{opacity:.3;cursor:not-allowed}
+.progress{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px}
+.progress span{font-size:.65rem;letter-spacing:2px;color:var(--gold)}
+.track{height:3px;width:100%;background:#632637;border-radius:10px;overflow:hidden}
+.fill{height:100%;width:14.28%;background:linear-gradient(90deg,#ff1744,#e8c16d);transition:width .6s}
+.music{
+position:fixed;right:14px;top:15px;z-index:120;
+background:#4a0010dd;border:1px solid var(--gold);
+border-radius:40px;padding:10px 14px;color:white;font-size:.75rem;
+}
+
+/* PHOTOS */
+.photo{
+position:relative;overflow:hidden;cursor:pointer;
+border:1px solid #e8c16d99;border-radius:20px;
+background:radial-gradient(circle at 50% 35%,#ff174433,transparent 48%),linear-gradient(140deg,#6b1029,#260009);
+box-shadow:0 10px 35px #0006;transition:transform .45s,box-shadow .45s;
+}
+.photo:hover{
+transform:translateY(-7px) scale(1.025);
+box-shadow:0 0 25px #ff174455,0 0 30px #e8c16d33;
+}
+.photo:after{
+content:"";position:absolute;inset:0;pointer-events:none;
+background:linear-gradient(120deg,transparent 35%,#ffffff28 50%,transparent 65%);
+background-size:250% 100%;opacity:0;
+}
+.photo:hover:after{opacity:1;animation:shimmer 1.2s linear}
+.photo img{
+position:absolute;inset:0;width:100%;height:100%;
+object-fit:contain;opacity:0;transition:opacity .6s;
+}
+.photo.has-image img{opacity:1}
+.placeholder{
+position:absolute;inset:0;display:flex;flex-direction:column;
+align-items:center;justify-content:center;gap:10px;
+text-align:center;color:#ffdce4;font-size:.7rem;
+letter-spacing:1.5px;padding:10px;
+}
+.placeholder b{font-size:2.2rem;color:#ff4569;animation:heartbeat 2s infinite}
+.photo.has-image .placeholder{display:none}
+.photo-label{
+position:absolute;bottom:0;left:0;width:100%;z-index:2;
+padding:15px 5px 12px;text-align:center;
+font-family:"Playfair Display",serif;font-size:1.1rem;
+background:linear-gradient(transparent,#240008ef);
+}
+
+/* PAGE 1 */
+.hero{max-width:950px;margin:auto;text-align:center;padding-top:4vh}
+.kicker{color:var(--gold);font-size:.7rem;letter-spacing:5px;margin-bottom:25px}
+.hero h1{
+font-size:clamp(2.3rem,7vw,5.4rem);line-height:1.24;
+animation:fadeUp 1.4s both,heroGlow 3s 1.4s infinite alternate;
+}
+@keyframes heroGlow{to{text-shadow:0 0 25px #ff174466,0 0 65px #ff174422}}
+.names{
+text-align:right;margin:28px 8% 35px 0;
+font:clamp(2rem,5vw,3.2rem) "Dancing Script",cursive;
+color:#f3d38c;text-shadow:0 0 20px #e8c16d77;
+}
+.couple-cards{
+max-width:720px;margin:auto;
+display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;
+}
+.couple-cards .photo{aspect-ratio:4/5;animation:glowPulse 4s infinite}
+.couple-cards h3{font-size:1.5rem;margin-top:12px;color:#ffced9}
+.tap{color:#e8a1b5;font-size:.7rem;margin-top:5px}
+.hero-bottom{margin:32px auto;max-width:700px;color:#f5c5d0;line-height:2}
+
+/* PAGE 2 */
+.intro{
+min-height:55vh;display:flex;align-items:center;justify-content:center;
+text-align:center;font:clamp(2rem,6vw,4.2rem) "Playfair Display",serif;
+animation:introFade 3s forwards;
+}
+@keyframes introFade{
+0%{opacity:0;transform:translateY(25px)}
+15%,75%{opacity:1;transform:none}
+100%{opacity:0;transform:translateY(-20px)}
+}
+.memory-content{display:none;max-width:1050px;margin:auto}
+.memory-content.show{display:block;animation:fadeUp .8s both}
+.memory-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.memory-card .photo{aspect-ratio:4/5}
+.memory-card.locked .photo img{filter:blur(14px);opacity:.75}
+.memory-card.locked .photo{filter:saturate(.5)}
+.memory-card.revealed .photo{border-color:#f4d89d;box-shadow:0 0 30px #e8c16d88}
+.reveal-btn{
+width:100%;margin-top:13px;border-radius:30px;padding:11px;
+background:#ffffff12;color:#fff;border:1px solid #e8a1b588;
+}
+.memory-status{text-align:center;margin:22px;color:#f0c6d1;font-size:.85rem}
+
+/* PAGE 3 */
+.story-list{max-width:780px;margin:40px auto;display:grid;gap:55px}
+.story-item{text-align:center;opacity:0;transform:translateY(35px);transition:1s}
+.story-item.visible{opacity:1;transform:none}
+.story-item .photo{aspect-ratio:16/9}
+.story-item h3{font-size:clamp(1.5rem,4vw,2.2rem);color:#f5d3a0;margin-top:20px}
+
+/* PAGE 4 */
+.child-stage{
+width:min(100%,550px);height:290px;margin:20px auto;
+position:relative;display:flex;align-items:center;justify-content:center;
+}
+#child3d{width:100%;height:100%;display:block}
+.speech{
+position:absolute;top:15px;right:0;
+background:#fff0f3;color:#6d1835;
+padding:13px 20px;border-radius:20px 20px 3px 20px;
+font-weight:600;box-shadow:0 8px 25px #0005;
+animation:bubble 1.4s ease-in-out infinite alternate;
+}
+@keyframes bubble{to{transform:translateY(-8px) rotate(2deg)}}
+.family-photo{max-width:680px;margin:20px auto}
+.family-photo .photo{aspect-ratio:16/9}
+.child-message{
+max-width:780px;margin:30px auto;padding:30px;text-align:center;
+font-family:"Dancing Script",cursive;font-size:clamp(1.5rem,4vw,2.2rem);
+line-height:1.65;color:#ffe3e9;
+}
+
+/* PAGE 5 */
+.gallery{
+display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+gap:17px;max-width:1100px;margin:35px auto 55px;
+}
+.gallery .photo{aspect-ratio:1/1}
+.gallery .placeholder{font-size:.56rem;letter-spacing:1px}
+.gallery .photo img{object-fit:cover}
+.video-heading{
+margin-top:65px;text-align:center;
+font-family:"Playfair Display",serif;
+font-size:clamp(2rem,5vw,3.3rem);color:#f5d3a0;
+}
+.video-grid{
+max-width:1000px;display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:24px;margin:30px auto;
+}
+.video-frame{
+position:relative;aspect-ratio:16/9;overflow:hidden;
+border:1px solid var(--gold);border-radius:20px;
+background:linear-gradient(140deg,#78334d,#2d1020);
+box-shadow:0 0 22px #e8c16d2c;transition:.4s;
+}
+.video-frame:hover{transform:scale(1.025);box-shadow:0 0 30px #e8c16d66}
+.video-frame video{
+width:100%;height:100%;object-fit:contain;background:#210c17;display:block;
+}
+.video-poster{
+position:absolute;inset:0;display:flex;align-items:center;
+justify-content:center;flex-direction:column;gap:12px;
+background:radial-gradient(circle,#e8a1b533,transparent 45%),linear-gradient(140deg,#78334d,#2d1020);
+pointer-events:none;transition:opacity .4s;
+}
+.video-frame.playing .video-poster{opacity:0}
+.play-circle{
+width:65px;height:65px;border-radius:50%;display:grid;place-items:center;
+background:#ffffff2c;border:1px solid white;font-size:1.5rem;
+box-shadow:0 0 25px #e8a1b566;
+}
+.video-label{color:#ffe5ec;font-size:.8rem;letter-spacing:2px}
+
+/* PAGE 6 ENVELOPE */
+.envelope-area{max-width:600px;margin:50px auto;text-align:center}
+.envelope{
+width:min(100%,420px);height:250px;margin:20px auto;
+position:relative;cursor:pointer;perspective:1000px;
+filter:drop-shadow(0 15px 25px #0005);
+}
+.envelope-body{
+position:absolute;inset:35px 0 0;
+background:linear-gradient(140deg,#a90030,#610018);
+border:1px solid #e8c16d;
+border-radius:5px 5px 15px 15px;z-index:1;
+}
+.envelope-back{
+position:absolute;inset:35px 0 0;
+background:linear-gradient(145deg,#8a0027,#43000f);
+clip-path:polygon(0 0,100% 0,50% 65%);
+z-index:3;
+}
+.envelope-flap{
+position:absolute;top:35px;left:0;width:100%;height:140px;
+background:linear-gradient(145deg,#edc875,#a86b32);
+clip-path:polygon(0 0,100% 0,50% 100%);
+transform-origin:top;transition:transform .8s ease;
+z-index:6;
+}
+.envelope.open .envelope-flap{
+transform:rotateX(180deg);
+visibility:hidden;
+transition:transform .8s ease,visibility 0s .8s;
+}
+.envelope-heart{
+position:absolute;z-index:8;top:110px;left:50%;
+transform:translateX(-50%);font-size:44px;
+filter:drop-shadow(0 0 12px #ff1744);
+animation:heartbeat 1.8s infinite;
+transition:.3s;
+}
+.envelope.open .envelope-heart{opacity:0}
+.envelope-seal{
+position:absolute;inset:0;z-index:5;pointer-events:none;
+background:linear-gradient(135deg,transparent 49.5%,#e8c16d 50%,transparent 50.5%);
+}
+.letter{
+display:none;position:relative;z-index:10;
+text-align:left;padding:35px 27px;
+color:#5a2439;background:linear-gradient(135deg,#fff8ed,#f7dfdf);
+border:2px solid #d6b36a;border-radius:7px;
+box-shadow:0 15px 45px #0005;
+font-family:"Dancing Script",cursive;
+font-size:1.5rem;line-height:1.8;
+}
+.letter.show{display:block;animation:letterRise 1s both}
+@keyframes letterRise{
+from{opacity:0;transform:translateY(100px) scale(.8)}
+to{opacity:1;transform:translateY(-15px) scale(1)}
+}
+.envelope.open{height:auto;min-height:80px;filter:none}
+.envelope.open .envelope-body,
+.envelope.open .envelope-back{display:none}
+.envelope.open .envelope-flap{display:none}
+.letter-sign{text-align:right;margin-top:30px;color:#8e3153}
+
+/* PAGE 7 */
+.final-stage{max-width:850px;text-align:center;margin:auto;padding-top:3vh}
+.final-photo{
+max-width:650px;margin:35px auto;padding:9px;
+border:2px solid var(--gold);border-radius:24px;
+background:linear-gradient(135deg,#d6b36a,#fff0c8,#9e6a32);
+box-shadow:0 0 45px #e8c16d55,0 0 100px #ff174422;
+animation:glowPulse 3s infinite;
+}
+.final-photo .photo{aspect-ratio:16/10;border:0}
+.final-message{
+max-width:760px;margin:30px auto;font-size:clamp(1.1rem,3vw,1.55rem);
+line-height:1.9;color:#ffe3e9;
+}
+.creator{margin:40px auto 15px;font:2rem "Dancing Script",cursive;color:#f5d3a0}
+.creator-names{font:clamp(1.7rem,4vw,2.5rem) "Playfair Display",serif;letter-spacing:3px}
+.footer-brand{margin-top:38px;color:#e8a1b5;font-size:.8rem;letter-spacing:2px;line-height:2}
+
+/* LIGHTBOX AND POPUP */
+.overlay{
+display:none;position:fixed;inset:0;z-index:300;
+background:#0f030af2;align-items:center;justify-content:center;
+padding:20px;backdrop-filter:blur(12px);
+}
+.overlay.show{display:flex}
+.lightbox-inner{position:relative;width:min(95%,950px);text-align:center}
+.lightbox-inner img{
+max-width:100%;max-height:78vh;object-fit:contain;
+border:2px solid var(--gold);border-radius:14px;
+animation:pageEnter .4s;
+}
+.close-btn{position:absolute;right:0;top:-45px;border:0;background:none;color:white;font-size:2rem}
+.light-nav{margin-top:15px;display:flex;justify-content:center;gap:15px}
+.popup-card{
+max-width:450px;width:100%;background:linear-gradient(145deg,#fff0f3,#f7dce5);
+color:#571a35;border:2px solid var(--gold);border-radius:25px;
+padding:35px 25px;text-align:center;animation:letterRise .5s;
+}
+.popup-card h2{font-size:2.2rem}
+.popup-card p{margin:18px 0;line-height:1.8}
+
+@media(max-width:650px){
+.page{padding:85px 5% 105px}
+.hero{padding-top:5vh}
+.couple-cards{gap:12px}
+.couple-cards h3{font-size:1.25rem}
+.memory-row{gap:9px}
+.memory-card .photo{aspect-ratio:3/4}
+.memory-card .placeholder{font-size:.5rem;letter-spacing:.5px}
+.gallery{gap:8px}
+.gallery .placeholder{font-size:.46rem;padding:4px}
+.video-grid{grid-template-columns:1fr;gap:18px}
+.navigation{bottom:8px;padding:7px}
+.nav-btn{padding:9px;font-size:.72rem}
+.child-stage{height:240px}
+.child-message{padding:20px 13px}
+}
+@media(prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+
+<body>
+
+<div id="ambient"></div>
+
+<!-- EDIT MEDIA PATHS HERE -->
+<script>
+const MEDIA={
+IMAGE_1_ASHU:"images/ashu.jpg",
+IMAGE_2_SAI:"images/sai.jpg",
+MEMORY_01:"images/memory1.jpg",
+MEMORY_02:"images/memory2.jpg",
+MEMORY_03:"images/memory3.jpg",
+STORY_IMAGE_01:"",
+STORY_IMAGE_02:"",
+STORY_IMAGE_03:"",
+CHILD_REFERENCE_IMAGE:"",
+FAMILY_IMAGE_01:"",
+FINAL_COUPLE_IMAGE:"",
+MEMORY_GALLERY_01:"",
+MEMORY_GALLERY_02:"",
+MEMORY_GALLERY_03:"",
+MEMORY_GALLERY_04:"",
+MEMORY_GALLERY_05:"",
+MEMORY_GALLERY_06:"",
+MEMORY_GALLERY_07:"",
+MEMORY_GALLERY_08:"",
+MEMORY_GALLERY_09:"",
+MEMORY_GALLERY_10:"",
+MEMORY_GALLERY_11:"",
+MEMORY_GALLERY_12:"",
+MEMORY_GALLERY_13:"",
+MEMORY_GALLERY_14:"",
+MEMORY_GALLERY_15:"",
+VIDEO_01:"",
+VIDEO_02:"",
+MUSIC:""
+};
+</script>
+
+<button class="music" id="musicButton" onclick="toggleMusic()">♫ Music OFF</button>
+<audio id="backgroundMusic" loop preload="none"></audio>
+
+<!-- PAGE 1 -->
+<section class="page active" id="page1">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<div class="hero">
+<div class="kicker">A CELEBRATION OF FOREVER ❤️</div>
+<h1>Happiest Marriage Day to the <span class="gradient">Most Beautiful and Understanding Couple</span></h1>
+<div class="gold-line"></div>
+<div class="names">Ashu & Sai ❤️</div>
+<div class="couple-cards">
+<div class="couple-card">
+<div class="photo" data-image="IMAGE_1_ASHU">
+<div class="placeholder"><b>♥</b>IMAGE_1_ASHU</div>
+<div class="photo-label">Ashu</div>
+</div>
+<h3>Ashu</h3><div class="tap">♡ A little message awaits you</div>
+</div>
+<div class="couple-card">
+<div class="photo" data-image="IMAGE_2_SAI">
+<div class="placeholder"><b>♥</b>IMAGE_2_SAI</div>
+<div class="photo-label">Sai</div>
+</div>
+<h3>Sai</h3><div class="tap">♡ A little message awaits you</div>
+</div>
+</div>
+<p class="hero-bottom">Two beautiful souls. One wonderful journey. An endless story of love. ❤️</p>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="page2">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<div class="intro" id="memoryIntro">Going Back to Your Memories...</div>
+<div class="memory-content" id="memoryContent">
+<h2 class="heading">Every Memory Has a <span class="gradient">Story ❤️</span></h2>
+<p class="subtitle">Some memories are waiting to be discovered. Reveal them one by one.</p>
+<div class="memory-row">
+<div class="memory-card revealed" data-memory="0">
+<div class="photo" data-image="MEMORY_01"><div class="placeholder"><b>♥</b>MEMORY_01</div></div>
+<button class="reveal-btn" onclick="revealMemory(0)">Explore Memory 1 ❤️</button>
+</div>
+<div class="memory-card locked" data-memory="1">
+<div class="photo" data-image="MEMORY_02"><div class="placeholder"><b>♥</b>MEMORY_02</div></div>
+<button class="reveal-btn" onclick="revealMemory(1)">Reveal Memory 2 ✨</button>
+</div>
+<div class="memory-card locked" data-memory="2">
+<div class="photo" data-image="MEMORY_03"><div class="placeholder"><b>♥</b>MEMORY_03</div></div>
+<button class="reveal-btn" onclick="revealMemory(2)">Reveal Memory 3 ✨</button>
+</div>
+</div>
+<div class="memory-status" id="memoryStatus">Memory 1 is waiting for you. ❤️</div>
+<div style="text-align:center"><button class="secondary" onclick="nextMemory()">Reveal the next memory →</button></div>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="page3">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<h2 class="heading">The Story of <span class="gradient">Their Love ❤️</span></h2>
+<p class="subtitle">Every chapter is beautiful when two hearts write it together.</p>
+<div class="story-list">
+<div class="story-item">
+<div class="photo" data-image="STORY_IMAGE_01"><div class="placeholder"><b>♥</b>STORY_IMAGE_01</div></div>
+<h3>How It Started</h3>
+</div>
+<div class="story-item">
+<div class="photo" data-image="STORY_IMAGE_02"><div class="placeholder"><b>♥</b>STORY_IMAGE_02</div></div>
+<h3>How It Is Done</h3>
+</div>
+<div class="story-item">
+<div class="photo" data-image="STORY_IMAGE_03"><div class="placeholder"><b>♥</b>STORY_IMAGE_03</div></div>
+<h3>How It Is Going On</h3>
+</div>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="page4">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<h2 class="heading">A Surprise From <span class="gradient">Your Little One ❤️</span></h2>
+<p class="subtitle">A little surprise, with a whole lot of love.</p>
+<div class="child-stage">
+<canvas id="child3d"></canvas>
+<div class="speech">Click the image! 💗</div>
+</div>
+<div class="family-photo">
+<div class="photo" data-image="FAMILY_IMAGE_01"><div class="placeholder"><b>♥</b>FAMILY_IMAGE_01</div></div>
+</div>
+<div class="child-message glass">"Thanks for the Beautiful Life, Mom and Dad. May it continue like this forever, without any fights, filled with endless love, happiness, and togetherness."</div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="page5">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<h2 class="heading">Every Picture Holds a <span class="gradient">Beautiful Memory</span></h2>
+<p class="subtitle">A collection of moments that will stay in our hearts forever.</p>
+<div class="gallery" id="gallery"></div>
+<h2 class="video-heading">Moving Memories ❤️</h2>
+<p class="subtitle">Some moments are too beautiful to be captured in just a photograph.</p>
+<div class="video-grid">
+<div class="video-frame">
+<video id="video1" controls playsinline preload="metadata"></video>
+<div class="video-poster"><div class="play-circle">▶</div><div class="video-label">VIDEO_01</div></div>
+</div>
+<div class="video-frame">
+<video id="video2" controls playsinline preload="metadata"></video>
+<div class="video-poster"><div class="play-circle">▶</div><div class="video-label">VIDEO_02</div></div>
+</div>
+</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="page6">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<h2 class="heading">A Little Letter From <span class="gradient">Memora Moments</span></h2>
+<p class="subtitle">Some feelings deserve more than words...</p>
+<div class="envelope-area">
+<div class="envelope" id="envelope" onclick="openLetter()">
+<div class="envelope-body"></div>
+<div class="envelope-back"></div>
+<div class="envelope-flap"></div>
+<div class="envelope-heart">♥</div>
+</div>
+<p class="subtitle" id="envelopeHint">Tap the envelope to open your surprise 💌</p>
+<div class="letter" id="letter">
+<p>Dear Ashu & Sai,</p><br>
+
+<p>Welcome to Memora Moments! ❤️</p>
+
+<p>To a truly beautiful couple, may this special day be the beginning of countless wonderful memories together. We hope to celebrate many more beautiful wedding anniversaries with you in the years to come.</p>
+
+<p>May your journey be filled with endless love, happiness, laughter, and togetherness. May your family grow with beautiful memories, and may your children always be a part of the joy and love you share.</p>
+
+<p>Today is all about celebrating your beautiful bond. Forget everything else, cherish every moment, create unforgettable memories, and enjoy every second of this special day!</p>
+
+<p>With love,<br>
+Team Memora Moments ❤️</p>
+
+<p>Your Memories. Your Story. Your Website.</p><br>
+
+<p>May your journey together always be filled with beautiful moments, endless understanding, laughter, patience and a love that grows stronger with every passing day.</p>
+<p>May every tomorrow bring another reason to smile, another memory to cherish and another chapter worth celebrating.</p>
+<p>With heartfelt wishes, we hope your home is always filled with warmth, respect, peace and togetherness.</p>
+<p class="letter-sign">With Love,<br>Memora Moments ❤️</p>
+</div>
+</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="page" id="page7">
+<div class="brand">MEMORA MOMENTS ✦</div>
+<div class="final-stage">
+<div class="kicker">AND THEIR BEAUTIFUL STORY CONTINUES...</div>
+<h2 class="heading">Forever Begins <span class="gradient">With You ❤️</span></h2>
+<div class="final-photo">
+<div class="photo" data-image="FINAL_COUPLE_IMAGE"><div class="placeholder"><b>♥</b>FINAL_COUPLE_IMAGE</div></div>
+</div>
+<div class="final-message">"Some memories are priceless, some bonds are forever, and some people make life beautiful. Wishing you both endless happiness, love, and togetherness!"</div>
+<div class="gold-line"></div>
+<div class="creator">With Love, Created By Your Brothers</div>
+<div class="creator-names">Koti & Eswar ❤️</div>
+<div class="footer-brand">MADE WITH LOVE BY MEMORA MOMENTS<br>Your Memories. Your Story. Your Website.</div>
+<p class="subtitle">Happy Marriage Anniversary, Ashu & Sai! ❤️🌹</p>
+<button class="primary" onclick="goToPage(1)">↻ Relive Your Love Story</button>
+</div>
+</section>
+
+<!-- NAVIGATION -->
+<nav class="navigation">
+<button class="nav-btn" onclick="goToPage(1)">⌂ Home</button>
+<button class="nav-btn" id="prevBtn" onclick="changePage(-1)">←</button>
+<div class="progress">
+<span id="progressText">PAGE 1 / 7</span>
+<div class="track"><div class="fill" id="progressFill"></div></div>
+</div>
+<button class="nav-btn" id="nextBtn" onclick="changePage(1)">Next →</button>
+</nav>
+
+<!-- LIGHTBOX -->
+<div class="overlay" id="lightbox">
+<div class="lightbox-inner">
+<button class="close-btn" onclick="closeLightbox()">×</button>
+<img id="lightboxImage" alt="Memory photograph">
+<div class="light-nav">
+<button class="secondary" onclick="galleryMove(-1)">← Previous</button>
+<button class="secondary" onclick="galleryMove(1)">Next →</button>
+</div>
+</div>
+</div>
+
+<!-- PERSONAL MESSAGE -->
+<div class="overlay" id="messagePopup">
+<div class="popup-card">
+<div style="font-size:2.5rem">❤️</div>
+<h2 id="popupTitle">A Special Wish</h2>
+<div class="gold-line"></div>
+<p id="popupText"></p>
+<button class="primary" onclick="closePopup()">Close with Love ❤️</button>
+</div>
+</div>
+
+<script>
+/* EDIT THESE PERSONAL MESSAGES */
+const PERSONAL_MESSAGES={
+Ashu:"Dear Ashu, may your life always be filled with happiness, strength and countless reasons to smile. May your love and care make every day beautiful. Wishing you a lifetime of wonderful memories. ❤️",
+Sai:"Dear Sai, may your beautiful smile never fade and may every day bring you more love, peace and happiness. Wishing you both a lifetime of togetherness and beautiful moments. ❤️"
+};
+
+let currentPage=1;
+let currentMemory=0;
+let currentGalleryIndex=0;
+let memoryTimer;
+const galleryKeys=Array.from({length:15},(_,i)=>"MEMORY_GALLERY_"+String(i+1).padStart(2,"0"));
+
+/* LOAD IMAGES */
+function loadPhotos(){
+document.querySelectorAll(".photo[data-image]").forEach(box=>{
+const key=box.dataset.image;
+const path=MEDIA[key];
+if(!path)return;
+const img=document.createElement("img");
+img.src=path;
+img.alt=key;
+img.loading="lazy";
+img.onerror=()=>{img.remove();box.classList.remove("has-image")};
+box.prepend(img);
+box.classList.add("has-image");
+});
+}
+
+/* EXACTLY 15 GALLERY PHOTOS */
+function createGallery(){
+const gallery=document.getElementById("gallery");
+galleryKeys.forEach(key=>{
+const box=document.createElement("div");
+box.className="photo";
+box.dataset.image=key;
+box.innerHTML='<div class="placeholder"><b>♥</b>'+key+'</div>';
+gallery.appendChild(box);
+});
+}
+
+/* VIDEO SETUP */
+function loadVideos(){
+[["video1","VIDEO_01"],["video2","VIDEO_02"]].forEach(([id,key])=>{
+const video=document.getElementById(id);
+const frame=video.parentElement;
+if(MEDIA[key]){
+video.src=MEDIA[key];
+}else{
+video.controls=false;
+}
+video.addEventListener("play",()=>frame.classList.add("playing"));
+video.addEventListener("pause",()=>{
+if(video.currentTime===0)frame.classList.remove("playing");
+});
+video.addEventListener("ended",()=>frame.classList.remove("playing"));
+frame.querySelector(".video-poster").addEventListener("click",()=>{
+if(!MEDIA[key]){
+alert("Add the "+key+" video path in the MEDIA configuration.");
+return;
+}
+video.play().catch(()=>{});
+});
+});
+}
+
+/* NAVIGATION */
+function goToPage(n){
+if(n<1||n>7)return;
+currentPage=n;
+document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+document.getElementById("page"+n).classList.add("active");
+document.getElementById("progressText").textContent="PAGE "+n+" / 7";
+document.getElementById("progressFill").style.width=(n/7*100)+"%";
+document.getElementById("prevBtn").disabled=n===1;
+document.getElementById("nextBtn").disabled=n===7;
+window.scrollTo({top:0,behavior:"smooth"});
+if(n===2)startMemoryPage();
+if(n===3)observeStories();
+if(n===4)startChild();
+}
+function changePage(d){goToPage(currentPage+d)}
+
+/* MEMORIES */
+function startMemoryPage(){
+clearTimeout(memoryTimer);
+currentMemory=0;
+const intro=document.getElementById("memoryIntro");
+const content=document.getElementById("memoryContent");
+intro.style.display="flex";
+content.classList.remove("show");
+updateMemoryCards();
+memoryTimer=setTimeout(()=>{
+if(currentPage!==2)return;
+intro.style.display="none";
+content.classList.add("show");
+},3000);
+}
+function updateMemoryCards(){
+document.querySelectorAll(".memory-card").forEach((card,i)=>{
+card.classList.toggle("revealed",i<=currentMemory);
+card.classList.toggle("locked",i>currentMemory);
+const img=card.querySelector("img");
+if(img)img.style.filter=i>currentMemory?"blur(14px)":"none";
+});
+document.getElementById("memoryStatus").textContent=
+currentMemory===2?"All three memories have been revealed. Keep these moments forever. ❤️":"Memory "+(currentMemory+1)+" is revealed. Discover the next one.";
+}
+function revealMemory(i){
+if(i>currentMemory+1||i<currentMemory)return;
+if(i===currentMemory&&currentMemory<2)currentMemory++;
+updateMemoryCards();
+}
+function nextMemory(){
+if(currentMemory<2)currentMemory++;
+updateMemoryCards();
+}
+let touchStart=0;
+const memoryRow=document.querySelector(".memory-row");
+memoryRow.addEventListener("touchstart",e=>touchStart=e.changedTouches[0].screenX,{passive:true});
+memoryRow.addEventListener("touchend",e=>{
+if(Math.abs(touchStart-e.changedTouches[0].screenX)>45)nextMemory();
+},{passive:true});
+
+/* STORY REVEALS */
+let storyObserver;
+function observeStories(){
+if(!("IntersectionObserver" in window)){
+document.querySelectorAll(".story-item").forEach(x=>x.classList.add("visible"));
+return;
+}
+if(storyObserver)storyObserver.disconnect();
+storyObserver=new IntersectionObserver(entries=>{
+entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("visible")});
+},{threshold:.15});
+document.querySelectorAll(".story-item").forEach(x=>storyObserver.observe(x));
+}
+
+/* PHOTO CLICKS */
+document.addEventListener("click",e=>{
+const photo=e.target.closest(".photo");
+if(!photo)return;
+const key=photo.dataset.image;
+if(!key)return;
+
+if(key==="IMAGE_1_ASHU"||key==="IMAGE_2_SAI"){
+const name=key==="IMAGE_1_ASHU"?"Ashu":"Sai";
+document.getElementById("popupTitle").textContent="A Little Wish for "+name+" ❤️";
+document.getElementById("popupText").textContent=PERSONAL_MESSAGES[name];
+document.getElementById("messagePopup").classList.add("show");
+return;
+}
+if(["MEMORY_01","MEMORY_02","MEMORY_03"].includes(key)){
+const index=Number(key.slice(-1))-1;
+if(index>currentMemory)return;
+}
+openPhoto(key);
+});
+
+function openPhoto(key){
+if(!MEDIA[key]){
+alert("Image placeholder: "+key+". Add its path in MEDIA.");
+return;
+}
+currentGalleryIndex=galleryKeys.indexOf(key);
+document.getElementById("lightboxImage").src=MEDIA[key];
+document.getElementById("lightbox").classList.add("show");
+}
+function galleryMove(d){
+if(currentGalleryIndex<0)return;
+currentGalleryIndex=(currentGalleryIndex+d+galleryKeys.length)%galleryKeys.length;
+const key=galleryKeys[currentGalleryIndex];
+document.getElementById("lightboxImage").src=MEDIA[key]||"";
+}
+function closeLightbox(){document.getElementById("lightbox").classList.remove("show")}
+function closePopup(){document.getElementById("messagePopup").classList.remove("show")}
+
+/* ENVELOPE: COVER DISAPPEARS, LETTER RISES */
+function openLetter(){
+const envelope=document.getElementById("envelope");
+if(envelope.classList.contains("open"))return;
+envelope.classList.add("open");
+document.getElementById("envelopeHint").style.display="none";
+setTimeout(()=>{
+document.getElementById("letter").classList.add("show");
+},750);
+}
+
+/* MUSIC */
+let musicOn=false;
+function toggleMusic(){
+const audio=document.getElementById("backgroundMusic");
+const btn=document.getElementById("musicButton");
+if(!MEDIA.MUSIC){
+alert("Add a music file path to MEDIA.MUSIC first.");
+return;
+}
+if(!musicOn){
+audio.src=MEDIA.MUSIC;
+audio.play().then(()=>{
+musicOn=true;btn.textContent="♫ Music ON";
+}).catch(()=>alert("Unable to play this audio file."));
+}else{
+audio.pause();musicOn=false;btn.textContent="♫ Music OFF";
+}
+}
+
+/* FLOATING HEARTS */
+const ambient=document.getElementById("ambient");
+function createHeart(){
+const el=document.createElement("span");
+el.className="float-heart";
+el.textContent=["♥","❤","💗","💕","♡"][Math.floor(Math.random()*5)];
+el.style.left=Math.random()*100+"%";
+el.style.fontSize=(12+Math.random()*28)+"px";
+el.style.animationDuration=(7+Math.random()*8)+"s";
+ambient.appendChild(el);
+setTimeout(()=>el.remove(),16000);
+}
+function createPetal(){
+const el=document.createElement("span");
+el.className="rose-petal";
+el.textContent=["🌹","🌸","💗","🌺"][Math.floor(Math.random()*4)];
+el.style.left=Math.random()*100+"%";
+el.style.fontSize=(13+Math.random()*16)+"px";
+el.style.animationDuration=(8+Math.random()*8)+"s";
+ambient.appendChild(el);
+setTimeout(()=>el.remove(),18000);
+}
+function createDust(){
+const el=document.createElement("span");
+el.className="gold-dust";
+const size=2+Math.random()*4;
+el.style.width=size+"px";
+el.style.height=size+"px";
+el.style.left=Math.random()*100+"%";
+el.style.animationDuration=(7+Math.random()*9)+"s";
+ambient.appendChild(el);
+setTimeout(()=>el.remove(),17000);
+}
+setInterval(createHeart,450);
+setInterval(createPetal,1500);
+setInterval(createDust,250);
+
+/* CLOSE POPUPS */
+document.querySelectorAll(".overlay").forEach(el=>{
+el.addEventListener("click",e=>{
+if(e.target===el)el.classList.remove("show");
+});
+});
+document.addEventListener("keydown",e=>{
+if(e.key==="Escape"){closeLightbox();closePopup()}
+if(e.key==="ArrowRight"&&!document.querySelector(".overlay.show"))changePage(1);
+if(e.key==="ArrowLeft"&&!document.querySelector(".overlay.show"))changePage(-1);
+});
+
+/* INITIALIZE */
+createGallery();
+loadPhotos();
+loadVideos();
+goToPage(1);
+</script>
+
+<!-- PROCEDURAL 3D CHILD PLACEHOLDER -->
+<script type="module">
+import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+
+const canvas=document.getElementById("child3d");
+const stage=canvas.parentElement;
+
+try{
+const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true});
+renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+renderer.setSize(stage.clientWidth,stage.clientHeight);
+
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(35,stage.clientWidth/stage.clientHeight,.1,100);
+camera.position.set(0,1.5,8);
+camera.lookAt(0,1.2,0);
+
+scene.add(new THREE.AmbientLight(0xffffff,2));
+const light=new THREE.DirectionalLight(0xffd9b0,3);
+light.position.set(3,6,5);
+scene.add(light);
+
+const child=new THREE.Group();
+scene.add(child);
+
+const skin=new THREE.MeshStandardMaterial({color:0xe7ae8e,roughness:.7});
+const hair=new THREE.MeshStandardMaterial({color:0x39221d,roughness:.9});
+const dress=new THREE.MeshStandardMaterial({color:0xe84e7b,roughness:.65});
+const white=new THREE.MeshStandardMaterial({color:0xffffff});
+const black=new THREE.MeshStandardMaterial({color:0x28151b});
+
+function sphere(parent,material,x,y,z,sx,sy,sz){
+const mesh=new THREE.Mesh(new THREE.SphereGeometry(1,32,24),material);
+mesh.position.set(x,y,z);mesh.scale.set(sx,sy,sz);
+parent.add(mesh);return mesh;
+}
+
+/* Stylized 3D placeholder character */
+sphere(child,dress,0,.85,0,.48,.7,.32);
+sphere(child,skin,0,1.95,0,.43,.48,.4);
+sphere(child,hair,0,2.23,-.03,.44,.3,.4);
+sphere(child,hair,-.35,2.02,.04,.13,.32,.27);
+sphere(child,hair,.35,2.02,.04,.13,.32,.27);
+
+/* Eyes */
+sphere(child,white,-.16,1.98,.36,.055,.065,.035);
+sphere(child,white,.16,1.98,.36,.055,.065,.035);
+sphere(child,black,-.16,1.98,.39,.025,.035,.018);
+sphere(child,black,.16,1.98,.39,.025,.035,.018);
+
+/* Smile */
+const smile=new THREE.Mesh(
+new THREE.TorusGeometry(.09,.014,8,24,Math.PI),
+new THREE.MeshStandardMaterial({color:0x9b354a})
+);
+smile.position.set(0,1.82,.38);
+smile.rotation.z=Math.PI;
+child.add(smile);
+
+/* Arms */
+sphere(child,skin,-.52,1.02,0,.15,.42,.15);
+const arm=new THREE.Group();
+arm.position.set(.45,1.3,0);
+child.add(arm);
+sphere(arm,skin,.1,-.15,0,.14,.32,.14);
+sphere(arm,skin,.22,.12,0,.16,.16,.15);
+
+/* Legs and shoes */
+sphere(child,skin,-.19,.18,0,.17,.34,.17);
+sphere(child,skin,.19,.18,0,.17,.34,.17);
+sphere(child,black,-.2,-.1,.12,.22,.12,.27);
+sphere(child,black,.2,-.1,.12,.22,.12,.27);
+
+child.position.x=2.9;
+let time=0,last=0,walking=false;
+
+function animate(now){
+requestAnimationFrame(animate);
+const dt=Math.min((now-last)/1000,.05);
+last=now;time+=dt;
+if(walking)child.position.x=Math.max(0,child.position.x-dt*1.3);
+arm.rotation.z=-.45+Math.sin(time*3)*.12;
+child.position.y=Math.sin(time*3)*.035;
+child.rotation.y=Math.sin(time*.7)*.08;
+renderer.render(scene,camera);
+}
+requestAnimationFrame(animate);
+
+window.startChild=()=>{walking=true};
+
+window.addEventListener("resize",()=>{
+renderer.setSize(stage.clientWidth,stage.clientHeight);
+camera.aspect=stage.clientWidth/stage.clientHeight;
+camera.updateProjectionMatrix();
+});
+}catch(e){
+console.warn("3D character could not initialize",e);
+}
+</script>
+
+<script>
+function startChild(){
+if(window.startChild)window.startChild();
+}
+</script>
+</body>
+</html>
